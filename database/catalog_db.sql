@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS catalog_db;
+USE catalog_db;
+CREATE TABLE products (
+  id BIGINT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  description TEXT,
+  price DOUBLE NOT NULL,
+  stock INT NOT NULL
+);

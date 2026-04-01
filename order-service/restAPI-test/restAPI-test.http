@@ -1,0 +1,15 @@
+
+
+GET http://localhost:5256/todoitems
+
+###
+
+POST http://localhost:5256/todoitems
+Content-Type: application/json
+
+{
+  "name": "Etudier",
+  "isComplete": false
+}
+
+###
