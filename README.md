@@ -91,14 +91,14 @@ mysql -u root -p < database/orders_db.sql
 
 ### 2. Service Catalogue (Spring Boot) — à lancer EN PREMIER
 ```bash
-cd catalog-service
+cd catalog-service/jpa-test
 mvn spring-boot:run
 ```
 Le service démarre sur http://localhost:8080
 
 ### 3. Service Commandes (ASP.NET Core)
 ```bash
-cd order-service
+cd order-service/restAPI-test
 dotnet run
 ```
 Le service démarre sur http://localhost:5000
